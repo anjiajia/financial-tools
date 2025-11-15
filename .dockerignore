@@ -1,0 +1,14 @@
+node_modules
+client/node_modules
+client/build
+.env
+.git
+.gitignore
+README.md
+Dockerfile
+.dockerignore
+.idea
+.vscode
+*.log
+DS_Store
+
